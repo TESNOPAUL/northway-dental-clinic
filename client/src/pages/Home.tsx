@@ -146,7 +146,9 @@ export default function Home() {
               <div className="hero__art-orbit hero__art-orbit--inner" />
               <div className="hero__art-card">
                 <span className="hero__art-label">Northway / Mpika</span>
-                <NorthStar />
+                <div className="hero__photo-frame">
+                  <img className="hero__photo" src="/assets/photos/dental-consultation.jpg" alt="A dentist speaking with a patient during a consultation" />
+                </div>
                 <p className="hero__art-title">Here for your<br /><em>next step.</em></p>
                 <div className="hero__art-rule" />
                 <div className="hero__art-meta"><MapPin size={16} /> Off St Andrews Road · Great N Rd</div>
@@ -182,6 +184,11 @@ export default function Home() {
               </div>
               <p className="section-heading__aside">From a first consultation to a brighter smile, we offer practical dental care for the moments that matter.</p>
             </div>
+            <div className="care-photo-strip" aria-label="A look at thoughtful dental care">
+              <figure><img src="/assets/photos/smiling-patient.jpeg" alt="Smiling patient receiving dental care" /><figcaption>Comfortable, human care</figcaption></figure>
+              <figure><img src="/assets/photos/dental-office.jpg" alt="Bright dental office prepared for a patient" /><figcaption>A calm place to begin</figcaption></figure>
+              <figure><img src="/assets/photos/dental-consultation.jpg" alt="Dentist and patient discussing treatment" /><figcaption>Clear next steps</figcaption></figure>
+            </div>
             <div className="service-list">
               {services.map(({ number, title, copy, icon: Icon }) => (
                 <article className="service-row" key={title}>
@@ -202,8 +209,8 @@ export default function Home() {
             <div className="about__visual">
               <span className="about__number">02</span>
               <div className="about__portrait">
+                <img className="about__photo" src="/assets/photos/smiling-patient.jpeg" alt="Patient smiling in a welcoming dental clinic" />
                 <div className="portrait-halo" />
-                <div className="portrait-initials">JS</div>
                 <div className="portrait-stethoscope"><Stethoscope size={47} strokeWidth={1.1} /></div>
               </div>
               <div className="about__caption"><span>Director</span><strong>Since June 2024</strong></div>
@@ -285,7 +292,7 @@ export default function Home() {
           <a className="brand brand--footer" href="#top"><NorthStar small /><span className="brand__words"><strong>Northway</strong><span>Dental Clinic</span></span></a>
           <div className="footer__links"><a href="https://www.facebook.com/search/top?q=Northway%20Dental%20Clinic" target="_blank" rel="noreferrer">Facebook <ArrowUpRight size={14} /></a><a href="https://share.google/6sgbxnQqjgSEWhmcE" target="_blank" rel="noreferrer">Google Maps <ArrowUpRight size={14} /></a><a href="mailto:info@nw-dental.com">Email us <ArrowUpRight size={14} /></a></div>
         </div>
-        <div className="container site-footer__bottom"><p>© {new Date().getFullYear()} Northway Dental Clinic · Mpika, Zambia</p><p>Pricing and medical aid / insurance acceptance should be confirmed directly.</p></div>
+        <div className="container site-footer__bottom"><p>© {new Date().getFullYear()} Northway Dental Clinic · Mpika, Zambia</p><p>Pricing and medical aid / insurance acceptance should be confirmed directly.</p><p>Photos: <a href="https://unsplash.com" target="_blank" rel="noreferrer">Unsplash</a> and <a href="https://www.pexels.com" target="_blank" rel="noreferrer">Pexels</a> · free-source images.</p></div>
       </footer>
     </div>
   );

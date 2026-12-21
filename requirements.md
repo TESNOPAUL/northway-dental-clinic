@@ -54,7 +54,9 @@
 - Visually verify desktop and mobile layouts.
 - Save a canonical checkpoint to `origin/main`.
 - Publish the site and report the published URL plus its visibility.
+- Keep Northway's layout and clinic voice distinct from Lumi while using a visually related teal/mint/coral/white palette.
+- If photos are used, source them from free providers, store them locally in the project, and add a small source credit in the footer.
 
 ## Out of scope
 - No pricing claims, insurance acceptance claims, medical guarantees, patient data storage, login, database, or custom backend.
-- No stock photo dependency is needed; the visual design should work with CSS, type, and icons alone.
+- Do not use paid or uncredited imagery; free-source photos are allowed when they strengthen the clinic story.
